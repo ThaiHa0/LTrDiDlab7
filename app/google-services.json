@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "919954858282",
+    "project_id": "crudfirestoredatabaselab7",
+    "storage_bucket": "crudfirestoredatabaselab7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:919954858282:android:1ade22cbab8387fb983e53",
+        "android_client_info": {
+          "package_name": "com.example.crudfirestoredatabase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5LWN3KsztAuAixO16UXqVyMZIPKXqqhc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
